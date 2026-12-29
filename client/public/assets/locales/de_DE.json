@@ -112,12 +112,12 @@
       "successMessage": "Du kannst diese Registerkarte schließen und zur App zurückkehren.",
       "clientTypes": {
         "mobile": "Mobile App",
-        "connector": "Desktop Connector"
+        "connector": "Desktop-Connector"
       }
     },
     "connectorSetup": {
       "title": "Nexterm Connector",
-      "serverUrl": "Server URL",
+      "serverUrl": "Server-URL",
       "serverUrlDescription": "Gib die URL deines Nexterm-Servers ein, um eine Verbindung herzustellen.",
       "connect": "Verbinde",
       "connecting": "Verbinden...",
@@ -166,9 +166,9 @@
     "sidebar": {
       "settings": "Einstellungen",
       "servers": "Server",
-      "monitoring": "Monitoring",
+      "monitoring": "Überwachung",
       "snippets": "Snippets",
-      "audit": "Audit",
+      "audit": "Protokoll",
       "account": "Konto",
       "logout": "Abmelden",
       "collapseTitle": "Seitenleiste ausblenden",
@@ -217,13 +217,16 @@
         "authenticationFailed": "Authentifizierung fehlgeschlagen",
         "permissionDenied": "Erlaubnis verweigert",
         "failed": "Verbindung fehlgeschlagen",
-        "closedUnexpectedly": "Verbindung unerwartet geschlossen",
         "error": "Verbindungsfehler aufgetreten",
         "scriptClosedUnexpectedly": "Unerwartetes Schließen der Skriptverbindung",
         "scriptError": "Skript-Verbindungsfehler aufgetreten",
         "rdpSessionConflict": "Die Sitzung wurde von dem Server getrennt, da eine andere Verbindung geöffnet wurde.",
         "rdpSessionTimeout": "Die RDP Sitzung wurde getrennt, da das Zeitlimit der Session erreicht wurde.",
-        "rdpSessionClosed": "Die RDP Sitzung wurde durch den verbundenen Server oder einen Administrator beendet."
+        "rdpSessionClosed": "Die RDP Sitzung wurde durch den verbundenen Server oder einen Administrator beendet.",
+        "endedDescription": "Die Sitzung wurde auf dem Remote-Host beendet.",
+        "endedTitle": "Sitzung beendet",
+        "interrupted": "Die Verbindung zum Server wurde unterbrochen.",
+        "lostTitle": "Verbindung verloren"
       },
       "accountLinkRequired": "Ein Konto mit diesem Benutzernamen existiert bereits. Bitte einen Administrator, die Verknüpfung mit deinem Konto zuzulassen."
     },
@@ -464,13 +467,13 @@
   },
   "monitoring": {
     "page": {
-      "title": "Server Monitoring",
+      "title": "Serverüberwachung",
       "subtitle": "Echtzeit-Serverstatistik und Zustandsüberwachung",
       "searchPlaceholder": "Server suchen...",
       "filters": {
-        "all": "All ({{count}})",
+        "all": "Alle ({{count}})",
         "online": "Online ({{count}})",
-        "issues": "Issues ({{count}})"
+        "issues": "Probleme ({{count}})"
       }
     },
     "errors": {
@@ -491,7 +494,7 @@
         "loadAverage": "Durchschnittliche Last",
         "processes": "Prozesse",
         "uptime": "Betriebszeit",
-        "nodes": "Nodes",
+        "nodes": "Knoten",
         "vms": "VMs/Container",
         "cpu": "CPU",
         "memory": "Arbeitsspeicher"
@@ -535,13 +538,13 @@
         "storage": "Speicher",
         "network": "Netzwerk",
         "processes": "Prozesse",
-        "nodes": "Nodes"
+        "nodes": "Knoten"
       },
       "overview": {
         "systemInfo": {
           "title": "System Informationen",
           "hostname": "Hostname",
-          "os": "OS",
+          "os": "Betriebssystem",
           "version": "Version",
           "kernel": "Kernel",
           "architecture": "Architektur",
@@ -550,11 +553,11 @@
           "noData": "Keine Systeminformationen verfügbar"
         },
         "memory": {
-          "title": "Memory",
-          "summary": "{{used}} of {{total}} ({{percent}}%)",
-          "used": "Used",
-          "cache": "Buffers / Cache",
-          "free": "Free"
+          "title": "Speicher",
+          "summary": "{{used}} von {{total}} ({{percent}}%)",
+          "used": "Verwendet",
+          "cache": "Puffer / Cache",
+          "free": "Frei"
         },
         "performance": {
           "title": "Leistungsmetriken",
@@ -641,7 +644,7 @@
       },
       "pve": {
         "clusterInfo": "Cluster-Informationen",
-        "onlineNodes": "Online Nodes",
+        "onlineNodes": "Online-Knoten",
         "totalCPU": "Gesamte CPU",
         "totalMemory": "Gesamter Arbeitsspeicher",
         "totalStorage": "Gesamter Speicher",
@@ -676,15 +679,16 @@
       "users": "Benutzer",
       "authentication": "Authentifizierung",
       "sources": "Quellen",
-      "ai": "AI",
-      "monitoring": "Monitoring",
+      "ai": "KI",
+      "monitoring": "Überwachung",
       "backup": "Speicher",
       "engines": "Engines",
       "permissions": "Benutzergruppen & Berechtigungen",
-      "trustedCertificates": "Vertrauenswürdige Zertifikate"
+      "trustedCertificates": "Vertrauenswürdige Zertifikate",
+      "connections": "Verbindungen"
     },
     "account": {
-      "title": "Account",
+      "title": "Konto",
       "demo": {
         "title": "Sicherheit",
         "description": "Passwort, Zwei-Faktor-Authentifizierung, Passkeys, API-Schlüssel und Profilbilder können nicht geändert werden, solange du als Gast unterwegs bist."
@@ -704,7 +708,7 @@
       "lastName": "Nachname",
       "appearance": "Erscheinungsbild",
       "appearanceDescription": "Wähle dein bevorzugtes Theme. Folgt automatisch deinen Systemeinstellungen und passt sich je nach Tageszeit an.",
-      "themeAuto": "Auto",
+      "themeAuto": "Automatisch",
       "themeLight": "Hell",
       "themeDark": "Dunkel",
       "themeDarkHint": "Drücke dreimal, um den OLED-Modus zu aktivieren.",
@@ -772,7 +776,6 @@
       "sessionSyncAcrossDevicesDesc": "Die Sitzungen werden auf allen Geräten verfügbar sein und synchronisiert",
       "sessionSyncSameBrowserDesc": "Die Sitzungen werden für die aktuelle Benutzersitzung synchronisiert",
       "sessionSyncSameTabDesc": "Die Sitzungen werden innerhalb deines Browser-Tabs synchronisiert",
-      "showAgentSessionsDesc": "Sitzungen, die vom KI-Assistenten oder von MCP-Agenten geöffnet wurden, als nur-lesen Tabs anzeigen",
       "twoFactorDialog": {
         "title": "2FA aktivieren",
         "description": "Scanne den Code mit deiner Authenticator-App oder gib den Code <span class=\"totp-code\">{{secret}}</span> manuell ein.",
@@ -825,13 +828,7 @@
         "neverUsed": "Noch nie benutzt",
         "expires": "Läuft ab {{date}}",
         "delete": "Löschen"
-      },
-      "remoteDesktop": "Remote Desktop",
-      "remoteDesktopDescription": "Standard Anzeigeskalierung für Remote Desktop Sitzungen. Verbindungen können diese Einstellung überschreiben und falls eine Skalierung während einer Sitzung ausgewählt wird, wird diese auf diesem Gerät gespeichert.",
-      "remoteDesktopScale": "Anzeigeskalierung",
-      "remoteDesktopScaleAuto": "Automatisch (an das Gerät anpassen)",
-      "remoteDesktopSyncEnabled": "Remote Desktop Einstellungen werden nun geräteübergreifend synchronisiert",
-      "remoteDesktopSyncDisabled": "Remote Desktop Einstellungen sind nun nur auf diesem Gerät gespeichert"
+      }
     },
     "passwordChange": {
       "title": "Passwort ändern",
@@ -876,7 +873,7 @@
         "identityManagementDescription": "Protokollierung der Erstellung, Änderung und Löschung von SSH-Identitäten",
         "passwordPasteLabel": "Passwort einfügen",
         "passwordPasteDescription": "Protokollierung der Verwendung der Aktion \"Passwort einfügen",
-        "serverManagementLabel": "Server Management",
+        "serverManagementLabel": "Serververwaltung",
         "serverManagementDescription": "Protokollierung der Erstellung, Änderung und Löschung von Serverkonfigurationen",
         "folderManagementLabel": "Ordnerverwaltung",
         "folderManagementDescription": "Protokollierung der Erstellung, Änderung und Löschung von Ordnern",
@@ -906,13 +903,17 @@
         },
         "actions": {
           "cancel": "Abbrechen",
-          "create": "Erstellen"
+          "create": "Erstellen",
+          "save": "Speichern"
         },
         "messages": {
           "nameRequired": "Name der Organisation ist erforderlich",
           "createSuccess": "Organisation erfolgreich erstellt",
-          "createFailed": "Organisation konnte nicht erstellt werden"
-        }
+          "createFailed": "Organisation konnte nicht erstellt werden",
+          "updateFailed": "Organisation konnte nicht aktualisiert werden",
+          "updateSuccess": "Organisation erfolgreich aktualisiert"
+        },
+        "editTitle": "Organisation bearbeiten"
       },
       "sessionSettings": {
         "sessionSettingsTab": "Live-Sessions",
@@ -927,7 +928,8 @@
           "updated": "Die Einstellungen für die Live-Sitzung wurden erfolgreich aktualisiert",
           "updateFailed": "Die Einstellungen der Live-Sitzung konnten nicht aktualisiert werden"
         }
-      }
+      },
+      "edit": "Bearbeiten"
     },
     "users": {
       "title": "{{count}} Benutzer",
@@ -1028,6 +1030,14 @@
         "pasteidentitypassword": {
           "title": "Identitätskennwort einfügen",
           "description": "Füge das Passwort für die Identität der aktuellen SSH-Verbindung ein"
+        },
+        "streamstats": {
+          "description": "Live-Statistiken für die aktuelle Remote-Desktop-Sitzung anzeigen",
+          "title": "Stream-Statistiken"
+        },
+        "terminalsearch": {
+          "description": "Den Scrollback des aktuellen Terminals durchsuchen",
+          "title": "Terminal durchsuchen"
         }
       },
       "recorder": {
@@ -1074,7 +1084,7 @@
         "copyPasteBehaviorNone": "Deaktiviert",
         "copyPasteBehaviorNoneHint": "Kopieren und Einfügen nur mittels Kontextmenüs",
         "copyPasteBehaviorSmart": "Smart Strg+C",
-        "copyPasteBehaviorSmartHint": "Kopiert nur, wenn ein Text ausgewählt ist, ansonsten wird Strg+C in den Terminal gesendet.",
+        "copyPasteBehaviorSmartHint": "Kopiert nur, wenn ein Text ausgewählt ist, andernfalls wird Strg+C in das Terminal gesendet.",
         "copyPasteBehaviorKeyboard": "Tastatur",
         "copyPasteBehaviorKeyboardHint": "Benutzt deine definierten Tastenkürzel für Kopieren/Einfügen",
         "copyPasteBehaviorMouse": "Maus",
@@ -1082,7 +1092,6 @@
         "copyPasteBehaviorMouseKeyboard": "Maus/Tastatur",
         "copyPasteBehaviorMouseKeyboardHint": "Aktiviert Maus- und Tastatur-Modus",
         "passwordPromptDetection": "Erkennung der Passworteingabe",
-        "autoReconnect": "Auto-erneut-verbinden",
         "enabled": "Aktiviert",
         "disabled": "Deaktiviert",
         "syncEnabled": "Die Eingabeeinstellungen werden nun mit deinem Konto synchronisiert",
@@ -1170,24 +1179,6 @@
         "single": "Ein Klick",
         "double": "Doppelklick",
         "label": "Offene Posten mit"
-      },
-      "sharedDrive": {
-        "title": "Gemeinsames Laufwerk",
-        "description": "Was Remote-Desktops über das freigegebene Laufwerk auf diesem Computer sehen können. Die Änderungen gelten für neue Verbindungen.",
-        "mode": {
-          "title": "Teilen",
-          "folder": "Ein Ordner",
-          "disk": "Gesamte Festplatte",
-          "off": "Nichts",
-          "diskWarning": "Remote-Desktops können jede Datei auf diesem Computer lesen, ändern und löschen."
-        },
-        "folder": {
-          "title": "Freigegebener Ordner",
-          "default": "Nexterm wurde in deinem Home-Ordner freigegeben",
-          "choose": "Ordner auswählen",
-          "reset": "Standard verwenden"
-        },
-        "folderError": "Der freigegebene Ordner konnte nicht vorbereitet werden"
       }
     },
     "authentication": {
@@ -1211,13 +1202,13 @@
         "editTitle": "Authentifizierungsanbieter bearbeiten",
         "fields": {
           "displayName": "Name anzeigen",
-          "displayNamePlaceholder": "z.B. Unternehmen SSO",
-          "issuerUrl": "Issuer URL",
+          "displayNamePlaceholder": "z. B. Unternehmens-SSO",
+          "issuerUrl": "Issuer-URL",
           "issuerUrlPlaceholder": "https://auth.company.com",
           "clientId": "Client-ID",
           "clientIdPlaceholder": "Client-ID",
-          "clientSecret": "Client Secret",
-          "clientSecretPlaceholder": "Client Secret",
+          "clientSecret": "Client-Secret",
+          "clientSecretPlaceholder": "Client-Secret",
           "clientSecretPlaceholderEdit": "Leer lassen, um das Vorhandene zu behalten",
           "redirectUri": "URI weiterleiten",
           "redirectUriPlaceholder": "https://your-domain.com/api/oidc/callback",
@@ -1264,7 +1255,7 @@
         "editTitle": "LDAP-Anbieter bearbeiten",
         "fields": {
           "displayName": "Anzeigename",
-          "displayNamePlaceholder": "z.B. Unternehmens-LDAP",
+          "displayNamePlaceholder": "z. B. Unternehmens-LDAP",
           "host": "Host",
           "hostPlaceholder": "ldap.company.com",
           "port": "Port",
@@ -1341,7 +1332,7 @@
       "authMethod": {
         "title": "Authentifizierung",
         "description": "Authentifizierung mit API Key oder deinem Anbieter-Abonnement",
-        "apiKey": "API Key",
+        "apiKey": "API-Schlüssel",
         "subscription": "Abonnement"
       },
       "subscription": {
@@ -1387,7 +1378,7 @@
       "hours": "Stunden",
       "servers": "Server",
       "statusChecker": {
-        "title": "Status Checker",
+        "title": "Statusprüfung",
         "description": "Lege fest, wie Nexterm den Online-/Offline-Status deiner Server überprüft.",
         "enable": {
           "title": "Status Checker einschalten",
@@ -1452,7 +1443,7 @@
         "createTitle": "Neue Identität erstellen",
         "editTitle": "Identität bearbeiten",
         "fields": {
-          "name": "Identität Name",
+          "name": "Name der Identität",
           "namePlaceholder": "Name der Identität eingeben",
           "username": "Benutzername",
           "usernamePlaceholder": "Benutzername (optional)",
@@ -1513,13 +1504,13 @@
         "createTitle": "Quelle hinzufügen",
         "editTitle": "Quelle bearbeiten",
         "name": "Name",
-        "namePlaceholder": "z.B. Unternehmensskripte",
+        "namePlaceholder": "z. B. Unternehmensskripte",
         "url": "Quelle URL",
         "urlPlaceholder": "https://scripts.example.com",
         "enabled": "Aktiviert",
         "enabledDescription": "Wenn deaktiviert, wird diese Quelle nicht synchronisiert",
         "validating": "Validierung der URL...",
-        "validationSuccess": "Gültige Quelle gefunden: {{snippets}} snippets, {{scripts}} scripts, {{themes}} themes",
+        "validationSuccess": "Gültige Quelle gefunden: {{snippets}} Snippets, {{scripts}} Skripte, {{themes}} Themes",
         "create": "Erstellen"
       },
       "messages": {
@@ -1544,16 +1535,16 @@
         "description": "Sieh dir die Speichernutzung deiner Nexterm-Daten an.",
         "database": "Datenbank",
         "recordings": "Aufzeichnungen",
-        "logs": "Logs",
+        "logs": "Protokolle",
         "total": "Gesamt"
       },
       "backupsSection": {
-        "title": "Backups",
+        "title": "Sicherungen",
         "description": "Konfiguriere Backup-Provider und plane automatische Backups."
       },
       "addProvider": "Anbieter hinzufügen",
       "editProvider": "Anbieter bearbeiten",
-      "providerName": "Anbieter Name",
+      "providerName": "Anbietername",
       "providerNamePlaceholder": "Mein Backup",
       "providerType": "Typ",
       "providerTypes": {
@@ -1573,7 +1564,7 @@
       "smbPasswordPlaceholder": "Passwort",
       "smbDomain": "Domäne (optional)",
       "smbDomainPlaceholder": "ARBEITSGRUPPE",
-      "webdavUrl": "WebDAV Server URL",
+      "webdavUrl": "WebDAV-Server-URL",
       "webdavUrlPlaceholder": "https://cloud.example.com/remote.php/dav/files/user",
       "webdavFolder": "Ordner (optional)",
       "webdavFolderPlaceholder": "Backups",
@@ -1592,20 +1583,20 @@
         "weekly": "Wöchentlich"
       },
       "retention": {
-        "title": "Retention Policy"
+        "title": "Aufbewahrungsrichtlinie"
       },
       "backups": "Backups",
       "includes": {
         "title": "In Backups einbeziehen",
         "database": "Datenbank",
         "recordings": "Aufzeichnungen",
-        "logs": "Logs"
+        "logs": "Protokolle"
       },
       "providers": "Anbieter",
       "saveSettings": "Einstellungen speichern",
       "noProviders": "Keine Backup-Anbieter",
       "noProvidersDescription": "Füge einen Backup-Anbieter hinzu, um mit der Erstellung von Backups zu beginnen.",
-      "backupList": "Backups - {{name}}",
+      "backupList": "Sicherungen – {{name}}",
       "loadingBackups": "Lade Backups...",
       "noBackups": "Keine Backups gefunden",
       "restoreConfirm": "Bist du sicher, dass du \"{{name}}\" wiederherstellen willst? Dadurch werden deine aktuellen Daten überschrieben und der Server neu gestartet.",
@@ -1653,7 +1644,7 @@
       "dialog": {
         "title": "Engine hinzufügen",
         "engineName": "Name der Engine",
-        "namePlaceholder": "z.B. Büronetzwerk",
+        "namePlaceholder": "z. B. Büronetzwerk",
         "create": "Engine erstellen"
       },
       "deleteConfirm": "Bist du sicher, dass du \"{{name}} \" löschen willst?",
@@ -1680,7 +1671,7 @@
       "memberCount_one": "{{count}} Mitglied",
       "memberCount_other": "{{count}} Mitglieder",
       "dangerousHint": "Diese Berechtigung gewährt weitreichende oder kritische Zugriffsrechte. Vergib sie nur mit Vorsicht.",
-      "roleName": "Benutzergruppen Name",
+      "roleName": "Name der Benutzergruppe",
       "roleNamePlaceholder": "z. B. Operatoren",
       "roleColor": "Farbe",
       "nameRequired": "Bitte gib einen Namen für die Benutzergruppe ein.",
@@ -1716,20 +1707,68 @@
         "description": "Stelle eine Verbindung zu deinen persönlichen Servern her, ohne deren Zertifikat oder Host-Schlüssel zu überprüfen. Verbindungen können dann abgefangen werden, ohne dass du es merkst. Server von Organisationen werden immer überprüft.",
         "error": "Die Einstellung konnte nicht gespeichert werden"
       }
+    },
+    "connections": {
+      "agentSessions": {
+        "description": "Sitzungen des KI-Assistenten oder von MCP-Agenten als nur lesbare Tabs anzeigen.",
+        "hide": "Ausblenden",
+        "show": "Anzeigen",
+        "title": "Agenten-Sitzungen"
+      },
+      "autoReconnect": {
+        "description": "Automatisch erneut verbinden, wenn eine Verbindung unerwartet abbricht.",
+        "disabled": "Vor dem Verbinden erneut fragen",
+        "enabled": "Automatisch erneut verbinden"
+      },
+      "connections": {
+        "syncDisabled": "Die Verbindungseinstellungen werden nicht mehr synchronisiert",
+        "syncEnabled": "Die Verbindungseinstellungen werden nun mit deinem Konto synchronisiert",
+        "title": "Sitzungsverhalten"
+      },
+      "remoteDesktop": {
+        "description": "Standard-Anzeigeskalierung für Remote-Desktop-Sitzungen. Verbindungen können sie überschreiben, und eine während einer Sitzung gewählte Skalierung wird auf diesem Gerät gespeichert.",
+        "scaleAuto": "Automatisch (Gerät anpassen)",
+        "syncDisabled": "Die Remote-Desktop-Einstellungen werden nun nur auf diesem Gerät gespeichert",
+        "syncEnabled": "Die Remote-Desktop-Einstellungen werden nun geräteübergreifend synchronisiert",
+        "title": "Remote-Desktop"
+      },
+      "sessionEnd": {
+        "close": "Tab schließen",
+        "description": "Was mit dem Tab passiert, wenn eine Sitzung auf dem Remote-Host beendet wird, z. B. durch `exit` oder Abmeldung.",
+        "keep": "Tab geöffnet lassen"
+      },
+      "sharedDrive": {
+        "description": "Was Remote-Desktops über das freigegebene Laufwerk auf diesem Computer sehen können. Änderungen gelten für neue Verbindungen.",
+        "folder": {
+          "choose": "Ordner auswählen",
+          "default": "Nexterm Shared in deinem Home-Ordner",
+          "reset": "Standard verwenden",
+          "title": "Freigegebener Ordner"
+        },
+        "folderError": "Der freigegebene Ordner konnte nicht vorbereitet werden",
+        "mode": {
+          "disk": "Gesamte Festplatte",
+          "diskWarning": "Remote-Desktops können jede Datei auf diesem Computer lesen, ändern und löschen.",
+          "folder": "Ein Ordner",
+          "off": "Nichts"
+        },
+        "title": "Gemeinsames Laufwerk"
+      },
+      "syncLoginRequired": "Bitte melde dich an, um die Verbindungseinstellungen zu synchronisieren"
     }
   },
   "tunnel": {
     "title": "Port-Weiterleitung",
     "identity": "Identität",
-    "remoteHost": "Remote Host",
-    "remotePort": "Remote Port",
+    "remoteHost": "Remote-Host",
+    "remotePort": "Remote-Port",
     "localPort": "Lokaler Port",
-    "start": "Start Tunnel",
+    "start": "Tunnel starten",
     "stop": "Stoppe Tunnel",
     "status": {
       "idle": "Nicht verbunden",
       "starting": "Starte...",
-      "listening": "Listening on localhost:{{port}}",
+      "listening": "Hört auf localhost:{{port}}",
       "error": "Fehler",
       "stopped": "Gestoppt"
     },
@@ -1762,7 +1801,7 @@
     "tags": {
       "title": "Tags",
       "createNewTag": "Neuen Tag erstellen",
-      "tagName": "Tag name",
+      "tagName": "Tag-Name",
       "create": "Erstellen",
       "filterByTags": "Nach Tags filtern",
       "clearAll": "Alle löschen",
@@ -1776,14 +1815,6 @@
       "renameFolder": "Ordner umbenennen",
       "folderSettings": "Ordner Einstellungen",
       "new": "Neu",
-      "sshServer": "SSH Server",
-      "telnetServer": "Telnet Server",
-      "rdpServer": "RDP Server",
-      "vncServer": "VNC Server",
-      "demoServer": "Demo-Verbindung",
-      "sftpServer": "SFTP-Server",
-      "ftpServer": "FTP-Server",
-      "ftpsServer": "FTPS-Server",
       "createServer": "Server erstellen",
       "import": "Importieren",
       "pve": "Proxmox VE",
@@ -1808,12 +1839,25 @@
       "deleteConfirm": "Bist du sicher, dass du „{{name}}“ löschen möchtest? Diese Aktion kann nicht rückgängig gemacht werden.",
       "deleteFailServer": "Das Löschen von „{{name}} “ ist fehlgeschlagen.",
       "deleteFailFolder": "Der Ordner „{{name}} “ konnte nicht gelöscht werden.",
-      "wakeOnLan": "Wake-On-LAN",
+      "wakeOnLan": "Wake-on-LAN",
       "shutdown": "Herunterfahren",
-      "stop": "Stop",
-      "start": "Start",
+      "stop": "Stoppen",
+      "start": "Starten",
       "joinSession": "An der Sitzung teilnehmen",
-      "joinSessionOf": "An der Sitzung von {{user}}"
+      "joinSessionOf": "An der Sitzung von {{user}}",
+      "demo": "Demo",
+      "ftp": "FTP",
+      "ftps": "FTPS",
+      "moonlight": "Moonlight",
+      "newPc": "Neuer PC",
+      "newServer": "Neuer Server",
+      "rdp": "RDP",
+      "renameOrganization": "Organisation umbenennen",
+      "rustdesk": "RustDesk",
+      "sftp": "SFTP",
+      "ssh": "SSH",
+      "telnet": "Telnet",
+      "vnc": "VNC"
     },
     "passwordHint": {
       "paste": "Passwort einfügen",
@@ -1824,8 +1868,8 @@
       "contextMenu": {
         "popOut": "In eigenem Fenster öffnen",
         "startSharing": "Sitzung teilen",
-        "readOnly": "Read-only",
-        "readWrite": "Read & Write",
+        "readOnly": "Nur lesbar",
+        "readWrite": "Lesen & Schreiben",
         "copyShareLink": "Link zum Teilen kopieren",
         "changePermissions": "Berechtigungen ändern",
         "stopSharing": "Teilen beenden",
@@ -1841,7 +1885,8 @@
         "zoomReset": "Zoom zurücksetzen",
         "displayScale": "Anzeigeskalierung ({{scale}}%)",
         "displayScaleAuto": "Automatisch ({{scale}}%)",
-        "displayScaleReset": "Standardwert benutzen"
+        "displayScaleReset": "Standardwert benutzen",
+        "quality": "Qualität"
       },
       "enableSplitView": "Geteilte Ansicht aktivieren",
       "disableSplitView": "Geteilte Ansicht deaktivieren",
@@ -1870,7 +1915,7 @@
       },
       "fields": {
         "name": "Name",
-        "icon": "Icon",
+        "icon": "Symbol",
         "serverIp": "Host",
         "port": "Port",
         "protocol": "Protokoll",
@@ -1879,7 +1924,8 @@
         "host": "Host",
         "macAddress": "MAC-Adresse",
         "wolBroadcastAddress": "Broadcast-Adresse",
-        "engine": "Engine"
+        "engine": "Engine",
+        "streamApp": "Anwendung"
       },
       "placeholders": {
         "serverName": "Server Name",
@@ -1919,7 +1965,6 @@
         "display": {
           "title": "Einstellungen anzeigen",
           "description": "Konfiguriere die Farbtiefe, das Verhalten bei Größenänderungen und die Skalierung für die Remote-Anzeige",
-          "colorDepth": "Farbtiefe",
           "resizeMethod": "Methode zur Größenänderung",
           "displayScale": "Anzeigeskalierung",
           "displayScaleAuto": "Automatisch (an das Gerät anpassen)",
@@ -2201,7 +2246,7 @@
         "error": "Ein Fehler ist aufgetreten"
       },
       "transfers": {
-        "title": "Transfers",
+        "title": "Übertragungen",
         "activeCount": "{{count}} aktiv",
         "allDone": "Alles erledigt",
         "clearFinished": "Fertig, alles klar",
@@ -2253,8 +2298,7 @@
         "uploadedSingle": "„{{name}}“ auf das Remote-Laufwerk hochgeladen",
         "uploadedMultiple": "Habe die Dateien „ {{count}} “ auf das Remote-Laufwerk hochgeladen",
         "uploadFailed": "{{count}} Das Hochladen der Datei(en) ist fehlgeschlagen",
-        "uploadPartial": "{{failed}} Datei(en) konnten nicht hochgeladen werden, {{succeeded}} war erfolgreich",
-        "downloaded": "Habe „{{name}}“ von einem Remote-Server heruntergeladen"
+        "uploadPartial": "{{failed}} Datei(en) konnten nicht hochgeladen werden, {{succeeded}} war erfolgreich"
       }
     },
     "automatedSession": {
@@ -2394,7 +2438,7 @@
       "broadcasting": "Broadcasting",
       "fullScreen": "Vollbild",
       "exitFullScreen": "Beende den Vollbildmodus",
-      "badgeOn": "ON"
+      "badgeOn": "AN"
     },
     "notesPanel": {
       "title": "Notizen",
@@ -2441,6 +2485,34 @@
       "disconnect": "Trennen",
       "failed": "Deine Entscheidung konnte nicht gespeichert werden",
       "acceptOnly": "Vertrauenszertifikat"
+    },
+    "stream": {
+      "stats": {
+        "bitrate": "Bitrate",
+        "decode": "{{value}} dekodieren",
+        "frameRate": "Bildrate",
+        "kbps": "kbit/s",
+        "latencyChart": "Latenz",
+        "mbps": "Mbit/s",
+        "ms": "ms",
+        "network": "Netzwerk",
+        "patches": "Patches",
+        "polling": "Langes Polling",
+        "streaming": "HTTP-Streaming",
+        "title": "Stream",
+        "video": "Video"
+      },
+      "unsupported": "Dieser Anzeige-Stream kann nur über HTTPS dekodiert werden."
+    },
+    "terminalSearch": {
+      "caseSensitive": "Groß-/Kleinschreibung beachten",
+      "next": "Nächstes Ergebnis",
+      "noResults": "Keine Ergebnisse",
+      "open": "Suchen",
+      "placeholder": "Suchen",
+      "previous": "Vorheriges Ergebnis",
+      "regex": "Regulären Ausdruck verwenden",
+      "wholeWord": "Nur ganze Wörter"
     }
   },
   "support": {
@@ -2462,6 +2534,10 @@
     "github": {
       "title": "Auf GitHub ansehen",
       "description": "Durchsuche den Quellcode und trage dazu bei."
+    },
+    "bug": {
+      "description": "Öffnet einen Fehlerbericht mit deiner Version.",
+      "title": "Fehler melden"
     }
   },
   "welcome": {
