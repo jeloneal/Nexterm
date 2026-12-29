@@ -752,8 +752,8 @@
         "optionalDescription": "Optionale Beschreibung",
         "saveChanges": "Änderungen speichern",
         "fromSource": "Von der Quelle",
-        "edit": "bearbeiten",
-        "delete": "löschen",
+        "edit": "Bearbeiten",
+        "delete": "Löschen",
         "deleteConfirm": "Bist du sicher, dass du das Thema \"{{name}} \" löschen möchtest?",
         "failedToLoadTheme": "Thema konnte nicht geladen werden",
         "nameAndCssRequired": "Name und CSS sind erforderlich",
@@ -795,8 +795,8 @@
         "createdAt": "Erstellt {{date}}",
         "registerError": "Der Passkey konnte nicht registriert werden. Bitte versuche es erneut.",
         "noPasskeys": "Noch keine Passkeys registriert",
-        "rename": "umbenennen",
-        "delete": "löschen"
+        "rename": "Umbenennen",
+        "delete": "Löschen"
       },
       "apiKeys": {
         "sectionTitle": "API-Schlüssel",
@@ -1499,8 +1499,8 @@
       "themes": "Themen",
       "neverSynced": "Nie synchronisiert",
       "sync": "Jetzt synchronisieren",
-      "edit": "bearbeiten",
-      "delete": "löschen",
+      "edit": "Bearbeiten",
+      "delete": "Löschen",
       "deleteConfirm": "Bist du sicher, dass du die Quelle \"{{name}}\" löschen möchtest? Alle synchronisierten Skripte und Snippets aus dieser Quelle werden ebenfalls gelöscht.",
       "status": {
         "success": "Synchronisiert",
@@ -1520,7 +1520,7 @@
         "enabledDescription": "Wenn deaktiviert, wird diese Quelle nicht synchronisiert",
         "validating": "Validierung der URL...",
         "validationSuccess": "Gültige Quelle gefunden: {{snippets}} snippets, {{scripts}} scripts, {{themes}} themes",
-        "create": "erstellen"
+        "create": "Erstellen"
       },
       "messages": {
         "created": "Quelle erfolgreich erstellt",
@@ -1763,7 +1763,7 @@
       "title": "Tags",
       "createNewTag": "Neuen Tag erstellen",
       "tagName": "Tag name",
-      "create": "erstellen",
+      "create": "Erstellen",
       "filterByTags": "Nach Tags filtern",
       "clearAll": "Alle löschen",
       "noTagsCreated": "Noch keine Tags erstellt",
@@ -1949,7 +1949,7 @@
           "title": "Terminal-Kompatibilität",
           "description": "Tastenverhalten für verschiedene Terminal Typen anpassen",
           "backspace": "Rücktaste",
-          "delete": "löschen",
+          "delete": "Löschen",
           "functionKeys": "Funktionstasten"
         }
       },
@@ -2152,7 +2152,7 @@
         "downloadSelected": "Ausgewählte herunterladen",
         "deleteSelected": "Ausgewählte löschen",
         "download": "Herunterladen",
-        "delete": "löschen",
+        "delete": "Löschen",
         "deleteConfirm": "Bist du sicher, dass du {{count}} Element(e) löschen möchtest?"
       },
       "header": {
